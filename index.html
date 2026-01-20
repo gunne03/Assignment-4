@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.13.2/jquery-ui.min.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.13.2/themes/smoothness/jquery-ui.css"
+    />
+  </head>
+  <body>
+    <div id="errors"  ></div>
+    <div id="success" ></div>
+    <div id="form">
+       <h2 id="formTitle">Registration Form</h2>
+      <div class="formelement">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" />
+      </div>
+      <div class="formelement">
+        <label for="phno">Phone-Number</label>
+        <input type="text" id="phno" name="phno" maxlength="10" />
+      </div>
+      <div class="formelement">
+        <label for="email">E-mail</label>
+        <input type="text" id="email" name="email">
+      </div>
+      <div class="formelement">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" minlength="8">
+        <br>
+        <label for="">"</label>
+        <input type="checkbox" id="showPassword"> Show Password
+      </div>
+      <div class="formelement">
+        <label for="confirmpassword">Confirm-Password</label>
+        <input type="password" id="confirmpassword" name="confirmpassword">
+      </div>
+      <input type="submit" id="submitbutton">
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
